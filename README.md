@@ -78,7 +78,7 @@ no MATLAB installation is needed.
 [1] F. Romdhane, F. Benzarti, A. Hamid, A new method for three-dimensional magnetic resonance images denoising. International Journal of Computational Vision and Robotics 2018 8:1, 1-17. DOI:10.1504/IJCVR.2018.090012
 
 ## License
-This repository is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](LICENSE). You may use and share the content non-commercially, with proper attribution, but you may not modify or create derivative works.
+This repository is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](LICENSE). You may copy and share the content for non-commercial purposes, with proper attribution, but you may not distribute modified versions or derivative works.
 
 ## Citation 
 Cite the code Cite the code [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20642368.svg)](https://doi.org/10.5281/zenodo.20642368)
